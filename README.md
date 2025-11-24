@@ -8,4 +8,3 @@ Designed to be small, clear, and reproducible:
 - simple metrics: causal_dependence & anchor_concentration
 - demo runner: `run_demo.sh`
 
-Unix-philosophy: many focused scripts, simple CLIs, minimal deps.
